@@ -1,5 +1,7 @@
 # Triagem IA vs Heurística
 
+![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white) ![Groq](https://img.shields.io/badge/LLM-Groq-F55036) [![CI](https://github.com/euwalteraugusto/triagem-ia-vs-heuristica/actions/workflows/ci.yml/badge.svg)](https://github.com/euwalteraugusto/triagem-ia-vs-heuristica/actions/workflows/ci.yml) [![Licença: MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
+
 Sistema de triagem automatizada de e-mails corporativos que compara, em tempo real, duas abordagens de classificação: **IA Generativa (LLM via Groq)** e uma **baseline heurística** (palavras-chave). O objetivo do projeto é responder, com dados reais, uma pergunta prática: *o ganho de acurácia da IA generativa compensa seu custo e latência em relação a um método simples e gratuito?*
 
 ## Como funciona (visão geral)
