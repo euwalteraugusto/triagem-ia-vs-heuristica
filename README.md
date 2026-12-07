@@ -4,6 +4,12 @@
 
 Sistema de triagem automatizada de e-mails corporativos que compara, em tempo real, duas abordagens de classificação: **IA Generativa (LLM via Groq)** e uma **baseline heurística** (palavras-chave). O objetivo do projeto é responder, com dados reais, uma pergunta prática: *o ganho de acurácia da IA generativa compensa seu custo e latência em relação a um método simples e gratuito?*
 
+## Demonstração
+
+![Dashboard de auditoria: LLM vs heurística](docs/dashboard.png)
+
+*Dashboard com 30 e-mails fictícios do próprio repositório (`mock_emails.json`), classificados de verdade pelo LLM e pela heurística. Os e-mails de teste têm o prefixo `[MOCK]`.*
+
 ## Como funciona (visão geral)
 
 1. O sistema roda sozinho em segundo plano (daemon), verificando a caixa de e-mail a cada 2 minutos.
